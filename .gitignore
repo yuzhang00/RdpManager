@@ -13,3 +13,7 @@ migrate_result.txt
 # (RdpManager.exe is the shipped green single-file build, so it IS committed.)
 .workbuddy/
 *.exe.bak
+
+# Rust build artifacts (source is committed; build output is not)
+rust/target/
+RdpManager-Rust.exe
